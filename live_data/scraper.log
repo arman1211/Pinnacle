@@ -1,0 +1,18 @@
+2025-09-21 15:34:01,868 - INFO - Starting continuous live scraping every 30 seconds
+2025-09-21 15:34:02,246 - INFO - Fetched 110 live matchups
+2025-09-21 15:34:02,328 - INFO - Fetched 1507 live markets
+2025-09-21 15:34:02,359 - INFO - Data saved: 110 matches to live_snapshot_20250921_153402.json
+2025-09-21 15:34:32,476 - INFO - Fetched 110 live matchups
+2025-09-21 15:34:32,558 - INFO - Fetched 1507 live markets
+2025-09-21 15:34:32,588 - INFO - Data saved: 110 matches to live_snapshot_20250921_153432.json
+2025-09-21 15:35:02,682 - INFO - Fetched 110 live matchups
+2025-09-21 15:35:02,769 - INFO - Fetched 2192 live markets
+2025-09-21 15:35:02,800 - INFO - Changes detected: {'total_changes': 92, 'odds_changes': 92, 'score_changes': 0, 'status_changes': 0}
+2025-09-21 15:35:02,802 - INFO - Data saved: 102 matches to live_snapshot_20250921_153502.json
+2025-09-21 15:35:32,885 - INFO - Fetched 110 live matchups
+2025-09-21 15:35:33,013 - INFO - Fetched 2192 live markets
+2025-09-21 15:35:33,040 - INFO - Data saved: 102 matches to live_snapshot_20250921_153533.json
+2025-09-21 15:35:55,850 - INFO - Stopping live scraping
+2025-09-21 16:13:10,810 - INFO - Fetched 156 live matchups
+2025-09-21 16:13:10,903 - INFO - Fetched 1787 live markets
+2025-09-21 16:13:10,957 - INFO - Data saved: 154 matches to live_snapshot_20250921_161310.json

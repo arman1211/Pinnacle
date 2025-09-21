@@ -1,0 +1,37 @@
+[
+  {
+    "matchId": 1614589056,
+    "slug": "rayo-vallecano-vs-celta-vigo",
+    "homeTeam": "Rayo Vallecano",
+    "awayTeam": "Celta Vigo",
+    "startTime": "2025-09-21T12:00:00Z",
+    "league": {
+      "name": "Spain - La Liga",
+      "group": "Spain",
+      "id": 2196
+    },
+    "sport": {
+      "name": "Soccer",
+      "id": 29
+    },
+    "odds": {
+      "moneyline": {
+        "home": -819,
+        "away": 1707,
+        "draw": 766
+      },
+      "spread": {},
+      "total": {},
+      "team_totals": {
+        "home": {
+          "over_2.5": -183,
+          "under_2.5": 141
+        }
+      }
+    },
+    "status": "pending",
+    "isLive": false,
+    "rotation": 37502,
+    "cutoffTime": "2025-09-23T18:45:00+00:00"
+  }
+]
